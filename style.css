@@ -1,0 +1,101 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilos generales */
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+header,
+section,
+div,
+#contacto {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header h1 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+header p {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+/* Títulos */
+h2 {
+    color: #1e40af;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Sección contacto (corrigiendo visualmente el select) */
+#contacto {
+    border-left: 5px solid #2563eb;
+}
+
+/* Experiencia */
+#experiencia p {
+    text-align: justify;
+}
+
+/* Proyectos */
+#proyecto {
+    border-left: 5px solid #16a34a;
+}
+
+#proyecto p {
+    margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+}
